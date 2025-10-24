@@ -1,1 +1,1 @@
-# Samiam
+# Samiam is letting this become a cat hat and mittens class.
